@@ -1,0 +1,21 @@
+{
+  "name": "Jaeyoung (Daniel) Lee",
+  "short_name": "Jaeyoung Lee",
+  "start_url": "/",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png?v=3",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/android-chrome-512x512.png?v=3",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#fbfaf6",
+  "background_color": "#fbfaf6",
+  "display": "standalone"
+}

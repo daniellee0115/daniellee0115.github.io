@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+.DS_Store
+*.docx
+*.doc
+*.pdf
+!JaeyoungLee_SWE_ML_Stanford_Resume.pdf
+profile_picture.jpg
+node_modules/
+.aws/
+.codex/
+.agents/
+*.pem
+*.key
